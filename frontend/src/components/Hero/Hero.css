@@ -1,0 +1,124 @@
+ *{
+    box-sizing: border-box;
+  }
+
+.hero{
+    height: 100vh;
+ background: -webkit-linear-gradient(to right, #bdc3c7, #2c3e50);
+  background: linear-gradient(to right, #bdc3c7, #2c3e50);
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: space-around;
+   
+}
+.hero_left h4 {
+      font-size: 20px;
+      letter-spacing: 2px;
+      font-weight: 500;
+      color: #111111;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+.hero_left{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding-left: 50px;
+}
+ .hero_left h1 {
+      font-size: 56px;
+      font-weight: 800;
+      color: #111111;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+.hero_left p{
+    font-size: 18px;
+      color: #333333;
+      line-height: 1.5;
+      margin-bottom: 40px;
+}
+.shop_btn {
+      background-color: #111111;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 600;
+      padding: 14px 36px;
+      border: none;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+.hero_right img{
+       height: 80vh;
+    width: 55vh;
+    margin-left: -60px;
+}
+
+@media(max-width:800px){
+  .hero_left{
+    padding-left: 20px;
+  }
+ .hero_left h1 {
+      font-size: 30px;   
+    }
+  .hero_right img{
+       height: 55vh;
+    width: 35vh;
+    /* display: none; */
+}
+}
+@media(max-width:500px){
+  .hero{
+    flex-direction: column;
+  }
+   .hero_right{
+      display: none;
+    }
+ .hero_left h1 {
+      font-size: 40px;   
+    }
+.hero_left h4 {
+      font-size: 25px;
+     
+    }
+}
+@media (max-width: 320px) {
+ 
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero_left h4 {
+    font-size: 18px;
+  }
+
+  .hero_left h1 {
+    font-size: 30px;
+  }
+
+  .hero_left p {
+    font-size: 16px;
+  }
+
+  .shop_btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .hero_right {
+    margin-top: 20px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+ 
+}

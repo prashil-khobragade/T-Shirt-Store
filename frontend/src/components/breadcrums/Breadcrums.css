@@ -1,0 +1,57 @@
+
+.Breadcrums img{
+    height: 10px;
+}
+.Breadcrums{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #5e5e5e;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 60px 170px;
+    text-transform: capitalize;
+    
+}
+@media (max-width: 800px) {
+  .Breadcrums {
+    font-size: 16px;
+    gap: 8px;
+    margin: 18px 0;
+  }
+
+  .Breadcrums img {
+    width: 12px;
+  }
+}
+@media (max-width: 500px) {
+  .Breadcrums {
+    font-size: 14px;
+    gap: 6px;
+    padding: 0 10px;
+  }
+
+  .Breadcrums img {
+    width: 11px;
+  }
+}
+@media (max-width: 375px) {
+  .Breadcrums {
+    font-size: 13px;
+    gap: 5px;
+  }
+
+  .Breadcrums img {
+    width: 10px;
+  }
+}
+@media (max-width: 320px) {
+  .Breadcrums {
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  .Breadcrums img {
+    width: 9px;
+  } 
+}
